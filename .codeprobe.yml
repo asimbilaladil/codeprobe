@@ -1,0 +1,12 @@
+language: typescript
+style: balanced
+rules:
+  - no unused variables
+  - prefer const over let when not reassigned
+  - always handle promise rejections
+  - avoid using 'any' type
+  - use meaningful variable names
+focus:
+  - security
+  - performance
+  - maintainability
